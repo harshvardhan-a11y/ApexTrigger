@@ -11,7 +11,7 @@ private class AccountTriggerTest {
             FROM Account
             WHERE Id = :accountRecord.Id
         ];
-        System.assertEquals('Created by AccountTrigger', insertedAccount.Description);
+        System.assertEquals('Created by AccountTrigger from salckbot', insertedAccount.Description);
     }
 
     @IsTest
